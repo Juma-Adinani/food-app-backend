@@ -1,0 +1,10 @@
+php artisan make:migration create_role_table --create=role
+php artisan make:migration create_customer_table --create=customer
+php artisan make:migration create_restaurant_table --create=restaurant
+php artisan make:migration create_restaurant_worker_table --create=restaurant_worker
+php artisan make:migration create_category_table --create=category
+php artisan make:migration create_food_table --create=food
+php artisan make:migration create_cart_table --create=cart
+php artisan make:migration create_order_table --create=order
+php artisan make:migration create_customer_order_table --create=customer_order
+php artisan make:migration create_payment_table --create=payment   
